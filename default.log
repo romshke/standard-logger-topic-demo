@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE log SYSTEM "logger.dtd">
+<log>
+<record>
+  <date>2026-02-09T11:52:43.486977500Z</date>
+  <millis>1770637963486</millis>
+  <nanos>977500</nanos>
+  <sequence>4</sequence>
+  <logger>Main</logger>
+  <level>INFO</level>
+  <class>Main</class>
+  <method>main</method>
+  <thread>1</thread>
+  <message>Info log message</message>
+</record>
+<record>
+  <date>2026-02-09T11:52:43.486977500Z</date>
+  <millis>1770637963486</millis>
+  <nanos>977500</nanos>
+  <sequence>6</sequence>
+  <logger>Main</logger>
+  <level>INFO</level>
+  <class>Main</class>
+  <method>main</method>
+  <thread>1</thread>
+  <message>Info Log</message>
+</record>
+</log>
